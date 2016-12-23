@@ -16,7 +16,7 @@ Solution
 Symptoms
 > Payment processor is outputting things like "could not find shares for block/round XXXX"
 
-> Missing coin_shares key in redis
+> Missing coin_shares key in Redis
 
 Solution
-> FOLLOW THE README and install the latest stable version of Redis
+> Try installing the latest stable version of Redis
